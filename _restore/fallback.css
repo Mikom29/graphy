@@ -1,0 +1,18 @@
+
+body { font: 15px/1.55 Georgia, serif; color: #222; max-width: 860px; margin: 0 auto; padding: 24px; }
+img { max-width: 100%; height: auto; } a { color: #a33; } h1, h2, h3 { font-family: Helvetica, Arial, sans-serif; line-height: 1.25; }
+ul { padding-left: 20px; }
+
+.recovered img, #content img { max-width: 100%; height: auto; }
+.lost-img { display: inline-block; padding: 24px; margin: 4px 0; border: 1px dashed #bbb; color: #777; font-size: 12px; }
+a[data-lost] { color: inherit; text-decoration: none; cursor: default; }
+.recovered .hentry { margin-bottom: 30px; }
+.recovered ol { list-style: none; margin: 0; padding: 0; }
+.recovered li.comment { margin: 12px 0; overflow: hidden; }
+.recovered .comment-author img { float: left; margin-right: 8px; width: 26px; height: 26px; }
+.recovered h2.entry-title { font-size: 20px; margin: 12px 0; }
+.recovered .entry-meta, .recovered .comment-meta { font-size: 11px; color: #777; }
+#content .recovered span, #content .recovered cite { float: none !important; font-size: inherit !important; color: inherit; position: static !important; }
+.recovered .old-comments li { margin: 14px 0; }
+.recovered .old-comments h2 { font-size: 16px; margin: 20px 0 10px; }
+.recovered .skip-link, .recovered .navigation { margin: 8px 0; }
